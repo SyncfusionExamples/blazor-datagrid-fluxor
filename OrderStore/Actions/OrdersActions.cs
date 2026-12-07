@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using FluxorSyncfusionGrid.Shared;
 
-namespace FluxorSyncfusionGrid.Client.OrderStore.Actions
+namespace FluxorSyncfusionGrid.OrderStore.Actions
 {
     public record SetErrorOrdersAction
     {

@@ -4,11 +4,11 @@ using System.Threading;
 using System.Threading.Tasks;
 using Fluxor;
 using FluxorSyncfusionGrid.Shared;
-using FluxorSyncfusionGrid.Client.OrderStore.Actions;
-using FluxorSyncfusionGrid.Client.OrderStore.States;
-using FluxorSyncfusionGrid.Client.Services;
+using FluxorSyncfusionGrid.OrderStore.Actions;
+using FluxorSyncfusionGrid.OrderStore.States;
+using FluxorSyncfusionGrid.Services;
 
-namespace FluxorSyncfusionGrid.Client.OrderStore.Effects
+namespace FluxorSyncfusionGrid.OrderStore.Effects
 {
     public class OrderEffects
     {

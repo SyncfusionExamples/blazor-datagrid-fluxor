@@ -1,7 +1,7 @@
 using Fluxor;
 using FluxorSyncfusionGrid.Shared;
 
-namespace FluxorSyncfusionGrid.Client.OrderStore.States
+namespace FluxorSyncfusionGrid.OrderStore.States
 {
     public record OrderState: OrderLoadableState
     {

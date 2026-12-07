@@ -2,12 +2,12 @@
 
 ## Overview
 
-This repository demonstrates how to integrate a Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) with Fluxor state management in a Blazor WebAssembly (.NET 10) application. The sample is a single standalone project and provides a reference architecture for managing Grid data through a centralized Fluxor store instead of directly binding data within UI components. The sample shows how a Syncfusion DataGrid can participate in a predictable state-management workflow while keeping models in a dedicated `Models` folder.
+This repository demonstrates how to integrate a Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) with Fluxor state management in a Blazor Web App (.NET 10, interactive server). The sample is a single project and provides a reference architecture for managing Grid data through a centralized Fluxor store instead of directly binding data within UI components. The sample shows how a Syncfusion DataGrid can participate in a predictable state-management workflow while keeping models in a dedicated `Models` folder.
 
 ## Key Features
 
 - Demonstrates integration between Syncfusion Blazor DataGrid and Fluxor state management.
-- Uses a standalone Blazor WebAssembly application targeting .NET 10 with Syncfusion Blazor 35.2.15.
+- Uses a Blazor Web App (interactive server render mode) targeting .NET 10 with Syncfusion Blazor 35.2.15.
 - Shows how DataGrid-related data can be managed through a centralized application state.
 - Demonstrates a separation of concerns between UI rendering and state management.
 - Uses Fluxor-based state management patterns within a Syncfusion Blazor application.
@@ -42,11 +42,12 @@ dotnet run
 
 ## Project Structure
 
-- `Pages/`, `Layout/`, `FormFields/` — Razor components, including the DataGrid page.
+- `Components/` — `App.razor`, `Routes.razor`, and the `Layout/`, `Pages/` (including the DataGrid page), and `FormFields/` Razor components.
 - `OrderStore/` — Fluxor actions, effects, reducers, and states.
 - `Services/` — the service that calls the Orders API.
-- `Models/` — shared model types.
-- `wwwroot/` — static assets and `index.html`.
+- `Models/` — model types.
+- `wwwroot/` — static assets (`app.css`, `lib/`).
+- `Program.cs`, `appsettings.json` — application startup and configuration.
 
 ## Support and Feedback
 

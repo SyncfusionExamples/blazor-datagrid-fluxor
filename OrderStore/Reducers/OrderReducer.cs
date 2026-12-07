@@ -1,9 +1,9 @@
 using Fluxor;
-using FluxorSyncfusionGrid.Client.OrderStore.Actions;
-using FluxorSyncfusionGrid.Client.OrderStore.States;
+using FluxorSyncfusionGrid.OrderStore.Actions;
+using FluxorSyncfusionGrid.OrderStore.States;
 using FluxorSyncfusionGrid.Shared;
 
-namespace FluxorSyncfusionGrid.Client.OrderStore.Reducers
+namespace FluxorSyncfusionGrid.OrderStore.Reducers
 {
     public static class OrderReducer
     {

@@ -6,7 +6,7 @@ using FluxorSyncfusionGrid.Shared;
 using Microsoft.Extensions.Configuration;
 using System;
 
-namespace FluxorSyncfusionGrid.Client.Services
+namespace FluxorSyncfusionGrid.Services
 {
     public class OrderService
     {
