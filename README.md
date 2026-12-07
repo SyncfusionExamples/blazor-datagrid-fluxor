@@ -7,47 +7,38 @@ This repository demonstrates how to integrate a Syncfusion [Blazor DataGrid](htt
 ## Key Features
 
 - Demonstrates integration between Syncfusion Blazor DataGrid and Fluxor state management.
-- Uses a hosted Blazor application architecture with separate `Client`, `Server`, and `Shared` projects.
-- Includes the solution file `FluxorSyncfusionGrid.sln`.
-- Shares application models and contracts through the `Shared` project.
-- Shows how DataGrid-related data can be managed through a centralized application state.
-- Demonstrates a separation of concerns between UI rendering, state management, and server-side processing.
-- Uses Fluxor-based state management patterns within a Syncfusion Blazor application.
+- Targets .NET 10 as a standalone Blazor WebAssembly app, using the current project structure.
+- Manages DataGrid data through a centralized Fluxor store (actions, reducers, effects, state).
+- Includes the solution file `FluxorSyncfusionGrid.slnx`.
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- Visual Studio 2026 or Visual Studio Code
+- .NET 10 SDK
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio**
 
 1. Clone or download this repository.
-2. Open `FluxorSyncfusionGrid.sln`.
-3. Restore all NuGet packages.
-4. Set the appropriate startup project for the hosted Blazor application if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+2. Open `FluxorSyncfusionGrid.slnx`.
+3. Restore all NuGet packages and build the solution.
+4. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
-
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the repository root containing `FluxorSyncfusionGrid.sln`.
 
 ```bash
 dotnet restore
 dotnet run
 ```
 
-4. Open the local application URL displayed after the application starts.
-
 ## Project Structure
 
-- `Client/` — contains the Blazor client application that renders the Syncfusion DataGrid UI and interacts with Fluxor state management.
-- `Server/` — contains the server-side application and APIs consumed by the client application.
-- `Shared/` — contains models, DTOs, and shared types referenced by both Client and Server projects.
+- `Layout/` — main layout and navigation menu.
+- `Pages/` — the DataGrid page (`Home.razor`), the edit forms and sample pages.
+- `OrderStore/` — Fluxor actions, reducers, effects and state.
+- `Services/` — `OrderService`, which calls the Orders web service configured in `wwwroot/appsettings.json`.
+- `Models/` — models shared by the store and the pages.
 
 ## Support and Feedback
 
